@@ -105,9 +105,10 @@ ChatGPTの登場直後から、腎臓内科の筆記試験問題を用いてAI�
 
 ### メディア掲載
 
+- m3.com Doctors LIFESTYLE「34歳医師が医療AI協会設立、無料学術集会も目指す」（2026）
 - HCPLive (US) "Machine Learning Could Offer Noninvasive, Reliable Diagnostic Tool in IgA Nephropathy" (2024)
 - HCPLive (US) "Machine Learning Could Improve IgA Nephropathy Diagnostics" (2023)
-- Health & Medicine Week (NewsRx) ほか、国内外 計8件
+- Health & Medicine Week (NewsRx) ほか、国内外 計9件
 
 ### 受賞・コンペティション
 
@@ -273,9 +274,10 @@ Legend: ◆ first author　■ last author　◎ corresponding author
 
 ### Media Coverage
 
+- m3.com Doctors LIFESTYLE "34-Year-Old Physician Founds a Medical AI Association, Aims to Hold a Free Academic Meeting" (2026)
 - HCPLive (US) "Machine Learning Could Offer Noninvasive, Reliable Diagnostic Tool in IgA Nephropathy" (2024)
 - HCPLive (US) "Machine Learning Could Improve IgA Nephropathy Diagnostics" (2023)
-- Health & Medicine Week (NewsRx) and others — 8 items in total, in Japan and internationally
+- Health & Medicine Week (NewsRx) and others — 9 items in total, in Japan and internationally
 
 ### Awards & Competitions
 
