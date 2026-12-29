@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600&family=Outfit:wght@200;300&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261229-portfolio-v18-touch">
+<link rel="stylesheet" href="style.css?v=20261229-portfolio-v19">
 </head>
 <body class="works-page">
 
@@ -340,7 +340,11 @@
       const nav = document.querySelector('header.nav');
       const gap = label.getBoundingClientRect().top - nav.getBoundingClientRect().bottom;
       // Allow for the section's entrance motion at desktop scale.
-      if (gap < 48 || gap > 72) window.scrollBy({top: gap - 52, behavior: 'instant'});
+      if (gap < 48 || gap > 72) {
+        // Follow the page's native scroll behavior for Education, like Research and Clinical Practice.
+        const followPage = fragment === '#field' && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollBy({top: gap - 52, behavior: followPage ? 'auto' : 'instant'});
+      }
     });
   }, { once: true });
 })();

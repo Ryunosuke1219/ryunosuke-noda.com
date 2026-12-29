@@ -516,9 +516,12 @@ a[href]:focus { outline: none; }
   #qualifications .course-providers li { padding-block: 4px; }
   #qualifications .course-providers li::before { top: .72em; }
 }
-#field h3, #committees li { text-wrap: balance; }
-#field p:not(.sec-label) { text-wrap: pretty; word-break: auto-phrase; }
-#field h3, #field p, #committees li { line-break: strict; }
+#field h3, #committees li { text-wrap: balance; line-break: strict; }
+/* Retain phrase grouping on desktop. On touch screens use the same paragraph flow as Research. */
+@media not all and (pointer: coarse) {
+  #field p:not(.sec-label) { text-wrap: pretty; word-break: auto-phrase; }
+  #field p { line-break: strict; }
+}
 #committees { container-type: inline-size; }
 @container (max-width: 32rem) {
   #committees .role-sep:not(.secondary) { display: block; font-size: 0; line-height: 0; }
@@ -554,7 +557,7 @@ a[href]:focus { outline: none; }
     }
   }
   :lang(ja) .qualification-fields li.jdla { word-break: keep-all; }
-  .works-page .j-closing { white-space: nowrap; }
+  #field p .nw { white-space: normal; }
   .works-page .j-license { white-space: nowrap; }
   @container (max-width: 364px) {
     .qualification-fields .jdla > span { display: block; }
@@ -562,9 +565,6 @@ a[href]:focus { outline: none; }
   @container (min-width: 43rem) and (max-width: 750px) {
     .qualification-fields .jdla > span { display: block; }
   }
-}
-@media (pointer: coarse) and (max-width: 372px) {
-  .works-page .j-closing { white-space: normal; }
 }
 @media (pointer: coarse) and (max-height: 480px) and (orientation: landscape) {
   .works-page .nav-inner { padding-block: 10px; }
