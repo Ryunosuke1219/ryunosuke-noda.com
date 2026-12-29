@@ -307,5 +307,30 @@
 </footer>
 
 <script src="main.js?v=20261008-v15"></script>
+<script>
+// Restore a direct Portfolio link after web fonts have settled above the section.
+(() => {
+  const fragment = location.hash;
+  if (!['#field', '#committees', '#qualifications'].includes(fragment)) return;
+  if (performance.getEntriesByType('navigation')[0]?.type === 'back_forward') return;
+  let interrupted = false;
+  const cancel = () => { interrupted = true; };
+  const inputs = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+  inputs.forEach(event => window.addEventListener(event, cancel, { passive: true, once: true }));
+  window.addEventListener('load', async () => {
+    await document.fonts.ready;
+    requestAnimationFrame(() => {
+      inputs.forEach(event => window.removeEventListener(event, cancel));
+      if (interrupted || location.hash !== fragment) return;
+      const section = document.getElementById(fragment.slice(1));
+      const label = section.querySelector('.sec-label, h2');
+      const nav = document.querySelector('header.nav');
+      const gap = label.getBoundingClientRect().top - nav.getBoundingClientRect().bottom;
+      // Allow for the section's entrance motion at desktop scale.
+      if (gap < 48 || gap > 72) window.scrollBy({top: gap - 52, behavior: 'instant'});
+    });
+  }, { once: true });
+})();
+</script>
 </body>
 </html>
