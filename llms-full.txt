@@ -153,9 +153,9 @@ ChatGPTの登場直後から、腎臓内科の筆記試験問題を用いてAI�
 
 #### 医療AIの学びを、公共財にする
 
-私一人の知識・能力には限界がある。AIによって、良くも悪くも医療や社会が急激に変化を遂げる中、私たちが何を知り、何を身につけるべきかも、その時々で大きく変わっていく。医療AIに取り組むなかで、何度もそう実感してきた。だからこそ、日々の診療を担う医療者とAIをつくる技術者が、それぞれの知識や経験を持ち寄り、立場を越えて議論できる場をつくりたいと思った。
+私一人の知見・能力には限界がある。AIによって、良くも悪くも医療や社会が急激に変化を遂げる中、私たちが何を知り、何を身につけるべきかも、その時々で大きく変わっていく。医療AIの研究や教育に取り組む中で、何度もそう実感してきた。だからこそ、日々の診療を担う医療者とAIをつくる技術者が、それぞれの知見や経験を持ち寄り、立場を越えて議論できる場をつくりたいと思った。
 
-2023年4月、有志とオンラインコミュニティ「AcademiX Medical」を立ち上げた。費用を気にせず学べるよう、コミュニティへの参加も、勉強会の動画視聴も完全無料にした。2026年12月現在、医療者、技術者、研究者、経営者、学生など148名が集まり、Slackで論文やAIの活用例を共有している。
+2023年4月、有志とオンラインコミュニティ「AcademiX Medical」を立ち上げた。費用を気にせず学べるよう、コミュニティへの参加も、勉強会の動画視聴も完全無料にした。2026年12月現在、医療者、技術者、研究者、経営者、学生など延べ148名が集まり、Slackで最新の論文やAIの活用事例を共有している。
 
 #### AIネイティブな、新しい学術団体をつくる
 
@@ -363,9 +363,9 @@ I remain active in clinical practice, with experience ranging from advanced acut
 
 #### Making medical AI education a public good
 
-There are limits to what I can know and do on my own. As AI rapidly reshapes medicine and society for better or worse, what we need to know and the skills we need to develop can change dramatically over time. My work in medical AI has taught me this time and again. That is why I wanted a place where clinicians who provide care every day and engineers who build AI systems could share their knowledge and experience and discuss ideas across disciplines.
+My own insights and abilities are limited. As AI rapidly reshapes medicine and society for better or worse, what we need to know and the skills we need to develop can change dramatically over time. My work in medical AI research and education has taught me this time and again. That is why I wanted a place where clinicians who provide care every day and engineers who build AI systems could share their insights and experience and discuss ideas across disciplines.
 
-In April 2023, I co-founded AcademiX Medical. To keep cost from getting in the way, we made it free to join our online community, attend study sessions and watch recordings. As of December 2026, our 148 members include clinicians, engineers, researchers, business leaders and students who share papers and practical uses of AI on Slack.
+In April 2023, I co-founded AcademiX Medical. To keep cost from getting in the way, we made it free to join our online community, attend study sessions and watch recordings. As of December 2026, cumulative participation has reached 148. On Slack, clinicians, engineers, researchers, business leaders and students share the latest research papers and examples of how AI is being used.
 
 #### Building a new AI-native academic society
 

@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600&family=Outfit:wght@200;300&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261229-portfolio-v19">
+<link rel="stylesheet" href="style.css?v=20261229-portfolio-v20">
 </head>
 <body class="works-page">
 
@@ -194,8 +194,8 @@
     <section class="section tight reveal" id="field">
     <h2>Education</h2>
     <h3>Making medical AI education a public good</h3>
-    <p style="color:var(--dim)">There are limits to what I can know and do on my own. As AI rapidly reshapes medicine and society for better or worse, what we need to know and the skills we need to develop can change dramatically over time. My work in medical AI has taught me this time and again. That is why I wanted a place where clinicians who provide care every day and engineers who build AI systems could share their knowledge and experience and discuss ideas across disciplines.</p>
-    <p style="color:var(--dim)">In April 2023, I co-founded AcademiX Medical. To keep cost from getting in the way, we made it free to join our online community, attend study sessions and watch recordings. As of December 2026, our 148 members include clinicians, engineers, researchers, business leaders and students who share papers and practical uses of AI on Slack.</p>
+    <p style="color:var(--dim)">My own insights and abilities are limited. As AI rapidly reshapes medicine and society for better or worse, what we need to know and the skills we need to develop can change dramatically over time. My work in medical AI research and education has taught me this time and again. That is why I wanted a place where clinicians who provide care every day and engineers who build AI systems could share their insights and experience and discuss ideas across disciplines.</p>
+    <p style="color:var(--dim)">In April 2023, I co-founded AcademiX Medical. To keep cost from getting in the way, we made it free to join our online community, attend study sessions and watch recordings. As of December 2026, cumulative participation has reached 148. On Slack, clinicians, engineers, researchers, business leaders and students share the latest research papers and examples of how AI is being used.</p>
     <h3>Building a new AI-native academic society</h3>
     <p style="color:var(--dim)">I am deeply grateful for the invitations I have received to speak at a range of scientific meetings and for the chance to invite colleagues to speak at sessions I have organized. I owe these invaluable opportunities to extraordinary mentors who have led the way in their fields. Now I want to offer my peers and the next generation the same opportunities. With that goal in mind, I founded the nonprofit Japanese Association for Medical AI Literacy (JAMAIL) in July 2026 and became its first president.</p>
     <p style="color:var(--dim)">At JAMAIL, all directors, auditors and committee members are in their twenties or thirties. We decide how to run the association. We are using AI agents to reduce administrative work so we can devote more time and energy to sharing knowledge and debating ideas. We want people to participate free of charge and organizers to have a manageable workload. <br>We are working to build this new model for academic societies, one that has only become possible in the age of AI.</p>
@@ -311,7 +311,8 @@
 // Restore a direct Portfolio link after web fonts have settled above the section.
 (() => {
   const fragment = location.hash;
-  if (!['#field', '#committees', '#qualifications'].includes(fragment)) return;
+  const fromHome = ['#clinical', '#research', '#field'].includes(fragment);
+  if (!fromHome && !['#committees', '#qualifications'].includes(fragment)) return;
   if (performance.getEntriesByType('navigation')[0]?.type === 'back_forward') return;
   let interrupted = false;
   const cancel = () => { interrupted = true; };
@@ -328,8 +329,8 @@
       const gap = label.getBoundingClientRect().top - nav.getBoundingClientRect().bottom;
       // Allow for the section's entrance motion at desktop scale.
       if (gap < 48 || gap > 72) {
-        // Follow the page's native scroll behavior for Education, like Research and Clinical Practice.
-        const followPage = fragment === '#field' && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+        // Keep the three home links on the same native scroll path.
+        const followPage = fromHome && !matchMedia('(prefers-reduced-motion: reduce)').matches;
         window.scrollBy({top: gap - 52, behavior: followPage ? 'auto' : 'instant'});
       }
     });

@@ -579,4 +579,4 @@ a[href]:focus { outline: none; }
   html[lang=en] .works-page .nav-links a { letter-spacing: .08em; }
   html[lang=ja] .works-page .timeline-list li > .nw { white-space: normal; }
 }
-.works-page :is(#field, #committees) { scroll-margin-top: 28px; }
+.works-page :is(#clinical, #research, #field, #committees) { scroll-margin-top: 28px; }
