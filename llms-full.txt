@@ -39,7 +39,7 @@ AIによって医療は、医師は、どうなっていくのか。より良い
 
 ---
 
-## 業績（Portfolio）
+## 職業人としての軌跡（Portfolio）
 
 最新の業績一覧は researchmap（https://researchmap.jp/nodaryu?lang=ja）および CV（PDF: https://ryunosuke-noda.com/cv/CV_ja.pdf）にあります。論文名をクリックすると、掲載ページへ移動できます。
 
@@ -249,7 +249,7 @@ Full lists of publications, lectures, and awards: Portfolio, researchmap (https:
 
 Walking the same road, together.
 
-## Portfolio
+## My Professional Journey
 
 The official, up-to-date list of achievements is on researchmap (https://researchmap.jp/nodaryu?lang=en) and in the CV (PDF: https://ryunosuke-noda.com/cv/CV_en.pdf). Click a paper title to visit its publication page.
 
