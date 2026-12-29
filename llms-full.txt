@@ -99,9 +99,9 @@ ChatGPTの登場直後から、腎臓内科の筆記試験問題を用いてAI�
 - 日本医療AIリテラシー協会 理事長
 - 日本腎臓学会 J-YNC（Japan-Young Nephrologist Committee）委員
 - 日本透析医学会 統計調査委員会 EDC推進検討ワーキンググループ委員
-- 日本腎・血液浄化AI学会 評議員・広報編集委員・学術委員
-- Abstract Reviewer, ISN World Congress of Nephrology 2027 (WCN’27) — The Smart Kidney (AI and Machine learning)
+- 日本腎・血液浄化AI学会 評議員／広報・編集委員会委員／学術委員会委員
 - 第6回日本腎・血液浄化AI学会学術集会・総会 プログラム委員
+- Abstract Reviewer, ISN World Congress of Nephrology 2027 (WCN’27) — The Smart Kidney (AI and Machine learning)
 
 ### メディア掲載
 
@@ -113,7 +113,7 @@ ChatGPTの登場直後から、腎臓内科の筆記試験問題を用いてAI�
 ### 受賞・コンペティション
 
 - 第7回全国医療AIコンテスト 準優勝（2位／80チーム、2026）
-- SIGNATE 【SOTA】医学論文の自動仕分けチャレンジ 金メダル（2023）／SIGNATE Master
+- SIGNATE 【SOTA】医学論文の自動仕分けチャレンジ 金メダル（2023）
 - 東京大学松尾研究室 GCI 2022 Winter Competition 1 上位入賞（6位／976人）
 - ダイバーシティ表彰（学術分野）（聖マリアンナ医科大学、2026）
 - 第18回 前田賞（聖マリアンナ医科大学、2025）
@@ -130,7 +130,7 @@ ChatGPTの登場直後から、腎臓内科の筆記試験問題を用いてAI�
 
 ### 診療（Clinical Practice）
 
-大学病院の高度急性期医療から、クリニックのかかりつけ医、地域の訪問診療まで経験してきた。内科・腎臓・透析の3つの専門医として、診療の現場に立ち続けている。
+大学病院の高度急性期医療から、クリニックのかかりつけ医、地域の訪問診療まで経験してきた。現在も診療の現場に立ち続けている。
 
 - **2016** JCHO東京新宿メディカルセンター 初期研修医
 - **2018** 虎の門病院 内科・腎臓内科 専攻医
@@ -149,13 +149,54 @@ ChatGPTの登場直後から、腎臓内科の筆記試験問題を用いてAI�
 - あけぼの病院
 - 静岡医療センター
 
-資格: 日本内科学会 内科専門医／日本腎臓学会 腎臓専門医／日本透析医学会 透析専門医
-
 ### 教育（Education）
 
-2023年、医療AIを学ぶための完全無料のオンラインコミュニティ「AcademiX Medical」を有志と創設。オンライン勉強会、Slackでの情報共有を通じて、医療者と技術者が分野を越えて学び合う場を運営してきた。
+#### 医療AIの学びを、公共財にする
 
-2026年、この活動を持続可能な公共基盤とするため、特定非営利活動法人日本医療AIリテラシー協会（JAMAIL）を設立し、理事長に就任。医療AIに関する教育・人材育成、情報の発信、分野を越えた交流・連携の促進に取り組んでいる。（JAMAIL公式サイト: https://jamail.or.jp/）
+私一人の知識・能力には限界がある。AIによって、良くも悪くも医療や社会が急激に変化を遂げる中、私たちが何を知り、何を身につけるべきかも、その時々で大きく変わっていく。医療AIに取り組むなかで、何度もそう実感してきた。だからこそ、日々の診療を担う医療者とAIをつくる技術者が、それぞれの知識や経験を持ち寄り、立場を越えて議論できる場をつくりたいと思った。
+
+2023年4月、有志とオンラインコミュニティ「AcademiX Medical」を立ち上げた。費用を気にせず学べるよう、コミュニティへの参加も、勉強会の動画視聴も完全無料にした。2026年12月現在、医療者、技術者、研究者、経営者、学生など148名が集まり、Slackで論文やAIの活用例を共有している。
+
+#### AIネイティブな、新しい学術団体をつくる
+
+非常にありがたいことに、様々な学会で、演者としてお招きいただき講演する立場も、企画者として演者をお招きする立場も経験してきた。各分野を牽引してきた偉大な先輩方からいただいた、こうした貴重な機会を、今度は同世代や次の世代に手渡したい。その思いを胸に、2026年7月、特定非営利活動法人日本医療AIリテラシー協会（JAMAIL）を設立し、理事長に就任した。
+
+本団体では、理事・監事・委員をすべて20～30代の若手が担い、運営方針も自分たちで決めている。AIエージェントを活用して事務負担を減らし、活動の核となる知の共有と議論に、より多くの時間と労力を割ける仕組みづくりも進めている。学ぶ人は無料で参加でき、運営する人も無理なく続けられる。そんな、AI時代だからこそできる、学術団体の新しいモデルづくりに挑んでいる。
+
+（JAMAIL公式サイト: https://jamail.or.jp/）
+
+### 資格・修了講座（Credentials）
+
+#### 学位・臨床資格
+
+- 学士（医学）　筑波大学
+- 博士（医学）　聖マリアンナ医科大学
+- 日本内科学会 内科専門医
+- 日本腎臓学会 腎臓専門医
+- 日本透析医学会 透析専門医
+- 身体障害者福祉法第15条指定医（じん臓機能障害）
+
+#### AI・データサイエンス
+
+- 日本メディカルAI学会 公認資格
+- 日本ディープラーニング協会 E（Engineer）資格
+- 日本ディープラーニング協会 G（General）検定
+- 日本ディープラーニング協会 Generative AI Test
+- SIGNATE Master
+- Google Cloud Generative AI Leader
+
+#### 修了講座
+
+- 東京大学 松尾研究室
+  - GCI 2022 Winter 修了
+  - Deep Learning基礎講座 2023 修了
+  - サマースクール2023「大規模言語モデル」修了
+- 聖マリアンナ医科大学
+  - 2022年度 未来の医療を創る医療人2030育成プロジェクト 修了
+- 北海道大学
+  - 2022年度 医療AI開発者養成プログラム（インテンシブ）修了
+- 東北大学
+  - 2023年度 医療AI人材育成コース（インテンシブ）修了
 
 ### CV
 
@@ -269,8 +310,8 @@ Legend: ◆ first author　■ last author　◎ corresponding author
 - Member, Japan-Young Nephrologist Committee (J-YNC), Japanese Society of Nephrology
 - Member, EDC Promotion Working Group, Statistical Survey Committee, Japanese Society for Dialysis Therapy
 - Councilor and Member of the Public Relations & Editorial Committee and the Academic Committee, Japanese Society of Artificial Intelligence in Nephrology and Blood Purification (JAINBP)
-- Abstract Reviewer, ISN World Congress of Nephrology 2027 (WCN’27) — The Smart Kidney (AI and Machine learning)
 - Program Committee Member, the 6th Annual Meeting of JAINBP
+- Abstract Reviewer, ISN World Congress of Nephrology 2027 (WCN’27) — The Smart Kidney (AI and Machine learning)
 
 ### Media Coverage
 
@@ -282,7 +323,7 @@ Legend: ◆ first author　■ last author　◎ corresponding author
 ### Awards & Competitions
 
 - First Runner-up (2nd of 80 teams), the 7th Japan National Medical AI Contest (2026)
-- Gold Medal, SIGNATE [SOTA] Medical Paper Classification Challenge (2023) / SIGNATE Master
+- Gold Medal, SIGNATE [SOTA] Medical Paper Classification Challenge (2023)
 - Top Ranking (6th of 976), GCI 2022 Winter Competition 1, Matsuo Lab, the University of Tokyo
 - St. Marianna University School of Medicine Award in Recognition of Academic Work Promoting Diversity (2026)
 - The 18th Maeda Award, St. Marianna University School of Medicine (2025)
@@ -299,7 +340,7 @@ Legend: ◆ first author　■ last author　◎ corresponding author
 
 ### Clinical Practice
 
-From advanced acute care at a university hospital to primary care at community clinics and home-visit medicine. As a board-certified specialist in internal medicine, nephrology, and dialysis, I continue to practice on the front line.
+I remain active in clinical practice, with experience ranging from advanced acute care at a university hospital to primary care at community clinics and home visits.
 
 - **2016** — Junior Resident, JCHO Tokyo Shinjuku Medical Center
 - **2018** — Fellow, Internal Medicine / Nephrology, Toranomon Hospital
@@ -318,13 +359,54 @@ From advanced acute care at a university hospital to primary care at community c
 - Akebono Hospital
 - Shizuoka Medical Center
 
-Board-certified: Internal Medicine (Japanese Society of Internal Medicine) / Nephrology (Japanese Society of Nephrology) / Dialysis (Japanese Society for Dialysis Therapy)
-
 ### Education
 
-In 2023, I co-founded AcademiX Medical, a completely free online community for learning medical AI. Through online study sessions and information sharing on Slack, it has become a place where medical professionals and engineers learn from one another across disciplines.
+#### Making medical AI education a public good
 
-In 2026, to turn this activity into a sustainable public foundation, I established the Japanese Association for Medical AI Literacy (JAMAIL) and became its founding president — working on education and human resource development in medical AI, information sharing, and cross-disciplinary collaboration. (JAMAIL Official Site: https://jamail.or.jp/)
+There are limits to what I can know and do on my own. As AI rapidly reshapes medicine and society for better or worse, what we need to know and the skills we need to develop can change dramatically over time. My work in medical AI has taught me this time and again. That is why I wanted a place where clinicians who provide care every day and engineers who build AI systems could share their knowledge and experience and discuss ideas across disciplines.
+
+In April 2023, I co-founded AcademiX Medical. To keep cost from getting in the way, we made it free to join our online community, attend study sessions and watch recordings. As of December 2026, our 148 members include clinicians, engineers, researchers, business leaders and students who share papers and practical uses of AI on Slack.
+
+#### Building a new AI-native academic society
+
+I am deeply grateful for the invitations I have received to speak at a range of scientific meetings and for the chance to invite colleagues to speak at sessions I have organized. I owe these invaluable opportunities to extraordinary mentors who have led the way in their fields. Now I want to offer my peers and the next generation the same opportunities. With that goal in mind, I founded the nonprofit Japanese Association for Medical AI Literacy (JAMAIL) in July 2026 and became its first president.
+
+At JAMAIL, all directors, auditors and committee members are in their twenties or thirties. We decide how to run the association. We are using AI agents to reduce administrative work so we can devote more time and energy to sharing knowledge and debating ideas. We want people to participate free of charge and organizers to have a manageable workload. We are working to build this new model for academic societies, one that has only become possible in the age of AI.
+
+(JAMAIL Official Site: https://jamail.or.jp/)
+
+### Qualifications & Training
+
+#### Degree & Clinical Qualifications
+
+- MD, University of Tsukuba
+- PhD in Medicine, St. Marianna University School of Medicine
+- Board-certified in Internal Medicine, Japanese Society of Internal Medicine
+- Board-certified in Nephrology, Japanese Society of Nephrology
+- Board-certified in Dialysis, Japanese Society for Dialysis Therapy
+- Designated physician for renal impairment (Article 15, Kawasaki City)
+
+#### AI & Data Science
+
+- Certification from the Japanese Association for Medical Artificial Intelligence
+- JDLA Deep Learning for ENGINEER (E)
+- JDLA Deep Learning for GENERAL (G)
+- JDLA Generative AI Test
+- SIGNATE Master
+- Google Cloud Generative AI Leader
+
+#### Completed Courses
+
+- Matsuo Lab, the University of Tokyo
+  - Global Consumer Intelligence (GCI) 2022 Winter
+  - Deep Learning Fundamentals 2023
+  - Summer School 2023 — Large Language Models
+- St. Marianna University School of Medicine
+  - Healthcare Professionals 2030 Training Project, 2022–23
+- Hokkaido University
+  - Clinical AI Human Resources Development Program (Intensive Course), 2022–23
+- Tohoku University
+  - Medical AI Training Program (Intensive Course), 2023–24
 
 ### CV
 

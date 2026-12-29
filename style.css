@@ -475,3 +475,108 @@ a[href]:focus { outline: none; }
 @media (prefers-reduced-motion: reduce) {
   .cursor-glow-layer { display: none !important; }
 }
+
+/* Portfolio — qualifications and training */
+#qualifications { scroll-margin-top: 28px; }
+#qualifications h2, #qualifications h3 { text-wrap: balance; }
+#qualifications .qualification-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21.5rem), 1fr));
+  gap: 24px 2.4rem;
+}
+#qualifications .qualification-fields h3 { margin-top: 0; }
+/* Share the six item rows across the columns, including rows that wrap.
+   Narrow screens keep the normal heading and list order. */
+#qualifications { container-type: inline-size; }
+@container (min-width: 45.4rem) {
+  @supports (grid-template-rows: subgrid) {
+    #qualifications .qualification-fields { row-gap: 0; }
+    #qualifications .qualification-fields > div,
+    #qualifications .qualification-fields .plain-list {
+      display: grid;
+      grid-template-rows: subgrid;
+    }
+    #qualifications .qualification-fields > div { grid-row: span 7; }
+    #qualifications .qualification-fields .plain-list { grid-row: span 6; }
+  }
+}
+#qualifications .course-providers > div {
+  display: grid;
+  grid-template-columns: minmax(0, 13rem) minmax(0, 1fr);
+  column-gap: 1.25rem;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+}
+#qualifications .course-providers dt { padding: 7px 0; font-size: .92rem; }
+#qualifications .course-providers dd { min-width: 0; }
+#qualifications .plain-list li { text-wrap: pretty; }
+@media (max-width: 640px), (min-width: 821px) and (max-width: 1030px) {
+  #qualifications .course-providers > div { grid-template-columns: minmax(0, 1fr); padding: 12px 0; }
+  #qualifications .course-providers dt { padding: 4px 0; }
+  #qualifications .course-providers li { padding-block: 4px; }
+  #qualifications .course-providers li::before { top: .72em; }
+}
+#field h3, #committees li { text-wrap: balance; }
+#field p:not(.sec-label) { text-wrap: pretty; word-break: auto-phrase; }
+#field h3, #field p, #committees li { line-break: strict; }
+#committees { container-type: inline-size; }
+@container (max-width: 32rem) {
+  #committees .role-sep:not(.secondary) { display: block; font-size: 0; line-height: 0; }
+}
+@container (max-width: 20rem) {
+  #committees .role-sep.secondary { display: block; font-size: 0; line-height: 0; }
+}
+
+/* Portfolio only. Keep the existing desktop scale for a mouse or trackpad. */
+@media (pointer: coarse) {
+  html:has(body.works-page) { zoom: 1 !important; }
+  .works-page :is(.nav-inner, .page-head, .section) { max-width: 1000px; }
+  .works-page .nav { background: linear-gradient(180deg, #0b1120 0%, rgba(11,17,32,.97) 75%, rgba(11,17,32,0) 100%); }
+  .works-page .nav-inner { padding-block: 18px; }
+  .works-page #qualifications .qualification-fields { grid-template-columns: minmax(0, 1fr); }
+  .works-page .course-providers dt { text-wrap: balance; }
+  #qualifications .course-providers > div { grid-template-columns: minmax(0, 1fr); padding: 12px 0; }
+  #qualifications .course-providers dt { padding: 4px 0; }
+  #qualifications .course-providers li { padding-block: 4px; }
+  #qualifications .course-providers li::before { top: .72em; }
+  @container (min-width: 43rem) {
+    .works-page #qualifications .qualification-fields { grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: clamp(18px, 3vw, 38px); }
+    #qualifications .course-providers > div { grid-template-columns: 12.5rem minmax(0,1fr); padding: 7px 0; }
+    #qualifications .course-providers dt { padding: 7px 0; }
+    #qualifications .course-providers li { padding-block: 7px; }
+    #qualifications .course-providers li::before { top: .95em; }
+    @supports (grid-template-rows: subgrid) {
+      #qualifications .qualification-fields { row-gap: 0; }
+      #qualifications .qualification-fields > div,
+      #qualifications .qualification-fields .plain-list { display: grid; grid-template-rows: subgrid; }
+      #qualifications .qualification-fields > div { grid-row: span 7; }
+      #qualifications .qualification-fields .plain-list { grid-row: span 6; }
+    }
+  }
+  :lang(ja) .qualification-fields li.jdla { word-break: keep-all; }
+  .works-page .j-closing { white-space: nowrap; }
+  .works-page .j-license { white-space: nowrap; }
+  @container (max-width: 364px) {
+    .qualification-fields .jdla > span { display: block; }
+  }
+  @container (min-width: 43rem) and (max-width: 750px) {
+    .qualification-fields .jdla > span { display: block; }
+  }
+}
+@media (pointer: coarse) and (max-width: 372px) {
+  .works-page .j-closing { white-space: normal; }
+}
+@media (pointer: coarse) and (max-height: 480px) and (orientation: landscape) {
+  .works-page .nav-inner { padding-block: 10px; }
+  .works-page .sec-label { margin-bottom: 6px; }
+  .works-page h2 { margin-bottom: 16px; }
+  .works-page h3 { margin: 18px 0 10px; }
+}
+@media (max-width: 379px) {
+  html[lang=en] .works-page .nav-inner { gap: 8px; padding-inline: 14px; }
+  html[lang=en] .works-page .nav-name { font-size: .74rem; letter-spacing: .08em; }
+  html[lang=en] .works-page .nav-links { gap: 12px; }
+  html[lang=en] .works-page .nav-links a { letter-spacing: .08em; }
+  html[lang=ja] .works-page .timeline-list li > .nw { white-space: normal; }
+}
+.works-page :is(#field, #committees) { scroll-margin-top: 28px; }

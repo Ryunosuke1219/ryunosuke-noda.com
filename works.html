@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600&family=Outfit:wght@200;300&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261008-v18">
+<link rel="stylesheet" href="style.css?v=20261229-portfolio-v18-touch">
 </head>
 <body class="works-page">
 
@@ -27,7 +27,7 @@
     <nav class="nav-links">
       <a href="works.html" class="current">Portfolio</a>
       <a href="contact.html">Contact</a>
-      <a href="en.html">EN</a>
+      <a href="en-works.html">EN</a>
     </nav>
   </div>
 </header>
@@ -118,16 +118,16 @@
   </div>
 
   <!-- 委員等 -->
-  <section class="section tight reveal">
+  <section class="section tight reveal" id="committees">
       <p class="sec-label">Committees</p>
       <h2>委員等</h2>
       <ul class="plain-list">
         <li>日本医療AIリテラシー協会 理事長</li>
         <li>日本腎臓学会 J-YNC（Japan-Young Nephrologist Committee）委員</li>
         <li>日本透析医学会 統計調査委員会 EDC推進検討ワーキンググループ委員</li>
-        <li>日本腎・血液浄化AI学会 評議員・広報編集委員・学術委員</li>
+        <li><span class="nw">日本腎・血液浄化AI学会 評議員</span><span class="role-sep">／</span><span class="nw">広報・編集委員会委員</span><span class="role-sep secondary">／</span><span class="nw">学術委員会委員</span></li>
+        <li><span class="nw">第6回日本腎・血液浄化AI学会</span><wbr><span class="nw">学術集会・総会 プログラム委員</span></li>
         <li>Abstract Reviewer, ISN World Congress of Nephrology 2027 (WCN’27) — The Smart Kidney (AI and Machine learning)</li>
-        <li>第6回日本腎・血液浄化AI学会学術集会・総会 プログラム委員</li>
       </ul>
     </section>
 
@@ -151,7 +151,7 @@
       <h2>受賞・コンペティション</h2>
       <ul class="plain-list">
         <li>第7回全国医療AIコンテスト 準優勝（2位／80チーム、2026）</li>
-        <li>SIGNATE 【SOTA】医学論文の自動仕分けチャレンジ 金メダル（2023）／SIGNATE Master</li>
+        <li>SIGNATE 【SOTA】医学論文の自動仕分けチャレンジ 金メダル（2023）</li>
         <li>東京大学松尾研究室 GCI 2022 Winter Competition 1 上位入賞（6位／976人）</li>
         <li>ダイバーシティ表彰（学術分野）（聖マリアンナ医科大学、2026）</li>
         <li>第18回 前田賞（聖マリアンナ医科大学、2025）</li>
@@ -178,7 +178,7 @@
   <section class="section tight reveal" id="clinical">
       <p class="sec-label">Clinical Practice</p>
       <h2>診療</h2>
-      <p style="color:var(--dim)">大学病院の高度急性期医療から、クリニックのかかりつけ医、地域の訪問診療まで経験してきた。内科・腎臓・透析の3つの専門医として、診療の現場に立ち続けている。</p>
+      <p style="color:var(--dim)">大学病院の高度急性期医療から、クリニックのかかりつけ医、地域の訪問診療まで経験してきた。現在も診療の現場に立ち続けている。</p>
       <ul class="timeline-list">
         <li><span class="year">2016</span><span class="nw">JCHO東京新宿メディカルセンター</span> <span class="nw">初期研修医</span></li>
         <li><span class="year">2018</span><span class="nw">虎の門病院</span> <span class="nw">内科・腎臓内科 専攻医</span></li>
@@ -197,7 +197,6 @@
         <li>あけぼの病院</li>
         <li>静岡医療センター</li>
       </ul>
-      <p class="notice" style="margin-top:16px">日本内科学会 内科専門医／日本腎臓学会 腎臓専門医／日本透析医学会 透析専門医</p>
     </section>
 
   <!-- 開く -->
@@ -205,13 +204,84 @@
     <section class="section tight reveal" id="field">
     <p class="sec-label">Education</p>
     <h2>教育</h2>
-    <p style="color:var(--dim)">2023年、医療AIを学ぶための完全無料のオンラインコミュニティ「AcademiX Medical」を有志と創設。オンライン勉強会、Slackでの情報共有を通じて、医療者と技術者が分野を越えて学び合う場を運営してきた。</p>
-    <p style="color:var(--dim)">2026年、この活動を持続可能な公共基盤とするため、特定非営利活動法人日本医療AIリテラシー協会（JAMAIL）を設立し、理事長に就任。医療AIに関する教育・人材育成、情報の発信、分野を越えた交流・連携の促進に取り組んでいる。</p>
+    <h3>医療AIの学びを、公共財にする</h3>
+    <p style="color:var(--dim)"><span class="nw">私一人の知識・能力</span>には限界がある。AIによって、<span class="nw">良くも悪くも</span>医療や社会が急激に<span class="nw">変化を遂げる中、</span>私たちが<span class="nw">何を知り、</span><span class="nw">何を身につけるべきかも、</span><span class="nw">その時々で</span>大きく変わっていく。医療AIに取り組むなかで、何度もそう実感してきた。だからこそ、<span class="nw">日々の診療を担う</span><span class="nw">医療者</span>と<span class="nw">AIをつくる</span><span class="nw">技術者</span>が、それぞれの知識や経験を持ち寄り、立場を越えて議論できる場をつくりたいと思った。</p>
+    <p style="color:var(--dim)"><span class="nw">2023年4月</span>、有志とオンライン<span class="nw">コミュニティ</span><span class="nw">「AcademiX Medical」</span>を立ち上げた。費用を気にせず学べるよう、<span class="nw">コミュニティ</span>への参加も、<span class="nw">勉強会</span>の動画視聴も<span class="nw">完全無料</span>にした。<span class="nw">2026年12月現在</span>、<span class="nw">医療者</span>、<span class="nw">技術者</span>、研究者、<span class="nw">経営者</span>、学生など<span class="nw">148名が集まり、</span>Slackで論文やAIの活用例を共有している。</p>
+    <h3>AIネイティブな、<span class="nw">新しい学術団体をつくる</span></h3>
+    <p style="color:var(--dim)"><span class="nw">非常にありがたいことに、</span><span class="nw">様々な学会で、</span><span class="nw">演者として</span><span class="nw">お招きいただき</span><span class="nw">講演する立場も、</span><span class="nw">企画者として</span><span class="nw">演者をお招きする</span>立場も<span class="nw">経験してきた。</span><span class="nw">各分野を</span><span class="nw">牽引してきた</span><span class="nw">偉大な先輩方</span>からいただいた、こうした<span class="nw">貴重な機会</span>を、今度は同世代や次の世代に<span class="nw">手渡したい。</span><span class="nw">その思いを胸に、</span><span class="nw">2026年7月</span>、<span class="nw">特定非営利活動法人</span><span class="nw">日本医療AIリテラシー協会</span><span class="nw">（JAMAIL）</span>を設立し、<span class="nw">理事長に就任した。</span></p>
+    <p style="color:var(--dim)"><span class="nw">本団体では、</span><span class="nw">理事・監事・委員</span>をすべて<span class="nw">20～30代</span>の<span class="nw">若手が担い、</span>運営方針も自分たちで決めている。<span class="nw">AIエージェント</span>を活用して<span class="nw">事務負担</span>を減らし、活動の核となる<span class="nw">知の共有と議論</span>に、より多くの<span class="nw">時間と労力</span>を割ける<span class="nw">仕組みづくり</span>も進めている。<span class="nw">学ぶ人</span>は無料で参加でき、運営する人も無理なく続けられる。<br><span class="nw">そんな、</span><span class="nw">AI時代だからこそできる、</span><span class="j-closing"><span class="nw">学術団体の</span><span class="nw">新しいモデルづくり</span>に<span class="nw">挑んでいる。</span></span></p>
     <p style="margin-top:24px">
       <a class="btn btn-secondary btn-small" href="https://jamail.or.jp/">JAMAIL 公式サイト →</a>
     </p>
   </section>
   </div>
+
+  <!-- 資格・修了講座 -->
+  <section class="section tight reveal" id="qualifications" aria-labelledby="qualifications-heading">
+    <p class="sec-label">Credentials</p>
+    <h2 id="qualifications-heading">資格・修了講座</h2>
+    <div class="qualification-fields">
+      <div>
+        <h3>学位・臨床資格</h3>
+        <ul class="plain-list">
+          <li>学士（医学）<span class="nw">　筑波大学</span></li>
+          <li>博士（医学）<span class="nw">　聖マリアンナ医科大学</span></li>
+          <li>日本内科学会 内科専門医</li>
+          <li>日本腎臓学会 腎臓専門医</li>
+          <li>日本透析医学会 透析専門医</li>
+          <li><span class="j-license">身体障害者福祉法第15条指定医</span><span class="nw">（じん臓機能障害）</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>AI・データサイエンス</h3>
+        <ul class="plain-list">
+          <li>日本メディカルAI学会 公認資格</li>
+          <li class="jdla">日本ディープラーニング協会 <span class="nw">E（Engineer）資格</span></li>
+          <li class="jdla">日本ディープラーニング協会 <span class="nw">G（General）検定</span></li>
+          <li class="jdla">日本ディープラーニング協会 <span class="nw">Generative AI Test</span></li>
+          <li>SIGNATE Master</li>
+          <li>Google Cloud <span class="nw">Generative AI Leader</span></li>
+        </ul>
+      </div>
+    </div>
+    <h3>修了講座</h3>
+    <dl class="course-providers">
+      <div>
+        <dt>東京大学 松尾研究室</dt>
+        <dd>
+          <ul class="plain-list">
+            <li><span class="nw">GCI 2022 Winter 修了</span></li>
+            <li>Deep Learning基礎講座 <span class="nw">2023 修了</span></li>
+            <li>サマースクール2023<wbr><span class="nw">「大規模言語モデル」修了</span></li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt>聖マリアンナ医科大学</dt>
+        <dd>
+          <ul class="plain-list">
+            <li><span class="nw">2022年度</span> 未来の医療を創る<wbr><span class="nw">医療人2030育成プロジェクト 修了</span></li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt>北海道大学</dt>
+        <dd>
+          <ul class="plain-list">
+            <li><span class="nw">2022年度</span> <span class="nw">医療AI開発者養成プログラム</span><wbr><span class="nw">（インテンシブ）修了</span></li>
+          </ul>
+        </dd>
+      </div>
+      <div>
+        <dt>東北大学</dt>
+        <dd>
+          <ul class="plain-list">
+            <li><span class="nw">2023年度</span> <span class="nw">医療AI人材育成コース</span><wbr><span class="nw">（インテンシブ）修了</span></li>
+          </ul>
+        </dd>
+      </div>
+    </dl>
+  </section>
 
   <!-- CV -->
   <section class="section tight reveal" id="cv">
