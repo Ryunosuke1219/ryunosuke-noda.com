@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>
-// The three home links use the desktop travel times even when the browser would jump.
+// Use the same 900 ms for Research on all devices. Other desktop links stay native.
 (() => {
   const fragment = location.hash;
-  const duration = new Map([['#clinical', 1500], ['#research', 450], ['#field', 1500]]).get(fragment);
-  if (!duration || !matchMedia('(pointer: coarse)').matches) return;
+  const duration = new Map([['#clinical', 1500], ['#research', 900], ['#field', 1500]]).get(fragment);
+  if (!duration || (fragment !== '#research' && !matchMedia('(pointer: coarse)').matches)) return;
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const navType = performance.getEntriesByType('navigation')[0]?.type;
   if (motion.matches || navType === 'back_forward' || navType === 'reload') return;
@@ -50,6 +50,8 @@
     // offsetTop excludes the short upward entrance animation of each section.
     let top = 0;
     for (let el = label; el; el = el.offsetParent) top += el.offsetTop;
+    // On desktop, offsetTop is measured before the page's CSS zoom.
+    if (fragment === '#research') top *= parseFloat(getComputedStyle(document.documentElement).zoom) || 1;
     const destination = Math.max(0, top - header.getBoundingClientRect().height - 30);
     const origin = scrollY;
     let start;
