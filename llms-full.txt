@@ -153,7 +153,7 @@ ChatGPTの登場直後から、腎臓内科の筆記試験問題を用いてAI�
 
 #### 医療AIの学びを、公共財にする
 
-AIによって、良くも悪くも医療や社会が急激に変化を遂げる中、私たちが何を知り、何を身につけるべきかも、その時々で大きく変わっていく。私一人の知識・能力には限界がある。医療AIの研究や教育に取り組む中で、何度もそう実感してきた。だからこそ、日々の診療を担う医療者とAIをつくる技術者が、それぞれの知見や経験を持ち寄り、立場を越えて議論できる場をつくりたいと思った。
+AIによって、良くも悪くも医療や社会が急激に変化を遂げる中、私たちが何を知り、何を身につけるべきかも、その時々で大きく変わっていく。私一人の知識・能力には限界がある。医療AIの研究や教育に取り組む中で、何度もそう実感してきた。だからこそ、日々の診療を担う医療者とAIをつくる技術者が、それぞれの知見や経験を持ち寄り、立場を越えて交流・議論できる場をつくりたいと思った。
 
 2023年4月、有志とオンラインコミュニティ「AcademiX Medical」を立ち上げた。費用を気にせず学べるよう、コミュニティへの参加も、勉強会の動画視聴も完全無料にした。2026年12月現在、医療者、技術者、研究者、経営者、学生など延べ148名が集まり、Slackで最新の論文やAIの活用事例を共有している。
 
@@ -363,7 +363,7 @@ I remain active in clinical practice, with experience ranging from advanced acut
 
 #### Making medical AI education a public good
 
-As AI rapidly reshapes medicine and society for better or worse, what we need to know and the skills we need to develop can change dramatically over time. My own knowledge and abilities are limited. My work in medical AI research and education has taught me this time and again. That is why I wanted a place where clinicians who provide care every day and engineers who build AI systems could share their insights and experience and discuss ideas across disciplines.
+As AI rapidly reshapes medicine and society for better or worse, what we need to know and the skills we need to develop can change dramatically over time. My own knowledge and abilities are limited. My work in medical AI research and education has taught me this time and again. That is why I wanted a place where clinicians who provide care every day and engineers who build AI systems could share their insights and experience, connect with one another, and discuss ideas across disciplines.
 
 In April 2023, I co-founded AcademiX Medical. To keep cost from getting in the way, we made it free to join our online community, attend study sessions and watch recordings. As of December 2026, cumulative participation has reached 148. On Slack, clinicians, engineers, researchers, business leaders and students share the latest research papers and examples of how AI is being used.
 
